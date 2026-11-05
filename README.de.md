@@ -1,10 +1,12 @@
-# Network monitor
+<p align="center"><img src="https://raw.githubusercontent.com/marco-cavallo/ha-network-monitor/main/images/banner.png" alt="Network monitor" width="100%"></p>
 
 [English](README.md) · [Italiano](README.it.md) · [Français](README.fr.md) · **Deutsch** · [Español](README.es.md)
 
 *Home-Assistant-Integration, die Ihr lokales Netzwerk überwacht.*
 
 *By Marco Cavallo*
+
+[![GitHub release](https://img.shields.io/github/v/release/marco-cavallo/ha-network-monitor?style=for-the-badge)](https://github.com/marco-cavallo/ha-network-monitor/releases) [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5?style=for-the-badge)](https://hacs.xyz/docs/faq/custom_repositories/) [![License](https://img.shields.io/github/license/marco-cavallo/ha-network-monitor?style=for-the-badge)](LICENSE)
 
 ---
 
@@ -13,6 +15,13 @@
 Eine Integration für Home Assistant, die das lokale Netzwerk regelmäßig scannt, bereits bekannte Home-Assistant-Geräte erkennt, bei nicht vertrauenswürdigen Geräten warnt und jene im Blick behält, auf die Sie nicht verzichten können: Router, DNS-Server, Zigbee-Koordinatoren, NVR.
 
 Keine Python-Abhängigkeiten, kein Cloud-Dienst. Alles läuft auf Ihrem eigenen Rechner.
+
+## Screenshots
+
+<p align="center"><img src="https://raw.githubusercontent.com/marco-cavallo/ha-network-monitor/main/images/netmon-panel.png" alt="Das Seitenleisten-Panel: jedes Gerät mit Status, offenen Ports und Aktionen per Klick." width="100%"></p>
+<p align="center"><em>Das Seitenleisten-Panel: jedes Gerät mit Status, offenen Ports und Aktionen per Klick.</em></p>
+
+<sub>Screenshots mit Beispieldaten.</sub>
 
 ## Funktionen
 
@@ -51,6 +60,14 @@ Push, E-Mail oder jedes Notify-Ziel, mit bearbeitbaren Vorlagen in 24 Sprachen.
 ---
 
 ## Installation
+
+**Mit einem Klick:**
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=marco-cavallo&repository=ha-network-monitor&category=integration)
+
+nach Installation und Neustart:
+
+[![Add integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=network_device_monitor)
 
 ### Über HACS (empfohlen)
 

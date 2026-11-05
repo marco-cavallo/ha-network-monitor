@@ -1,10 +1,12 @@
-# Network monitor
+<p align="center"><img src="https://raw.githubusercontent.com/marco-cavallo/ha-network-monitor/main/images/banner.png" alt="Network monitor" width="100%"></p>
 
 [English](README.md) · [Italiano](README.it.md) · **Français** · [Deutsch](README.de.md) · [Español](README.es.md)
 
 *Intégration Home Assistant qui surveille votre réseau local.*
 
 *By Marco Cavallo*
+
+[![GitHub release](https://img.shields.io/github/v/release/marco-cavallo/ha-network-monitor?style=for-the-badge)](https://github.com/marco-cavallo/ha-network-monitor/releases) [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5?style=for-the-badge)](https://hacs.xyz/docs/faq/custom_repositories/) [![License](https://img.shields.io/github/license/marco-cavallo/ha-network-monitor?style=for-the-badge)](LICENSE)
 
 ---
 
@@ -13,6 +15,13 @@
 Une intégration pour Home Assistant qui analyse le réseau local à intervalles réguliers, reconnaît les appareils déjà connus de Home Assistant, vous alerte lorsqu'un appareil absent de votre liste de confiance apparaît, et surveille ceux dont vous ne pouvez pas vous passer : routeur, serveur DNS, coordinateurs Zigbee, NVR.
 
 Aucune dépendance Python, aucun service cloud. Tout fonctionne sur votre machine.
+
+## Captures d'écran
+
+<p align="center"><img src="https://raw.githubusercontent.com/marco-cavallo/ha-network-monitor/main/images/netmon-panel.png" alt="Le panneau latéral : chaque appareil avec son état, ses ports ouverts et des actions en un clic." width="100%"></p>
+<p align="center"><em>Le panneau latéral : chaque appareil avec son état, ses ports ouverts et des actions en un clic.</em></p>
+
+<sub>Captures réalisées avec des données de démonstration.</sub>
 
 ## Fonctionnalités
 
@@ -51,6 +60,14 @@ Push, e-mail ou tout service notify, avec des modèles modifiables en 24 langues
 ---
 
 ## Installation
+
+**En un clic :**
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=marco-cavallo&repository=ha-network-monitor&category=integration)
+
+après l'installation et le redémarrage :
+
+[![Add integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=network_device_monitor)
 
 ### Via HACS (recommandé)
 

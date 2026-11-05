@@ -1,10 +1,12 @@
-# Network monitor
+<p align="center"><img src="https://raw.githubusercontent.com/marco-cavallo/ha-network-monitor/main/images/banner.png" alt="Network monitor" width="100%"></p>
 
 **English** · [Italiano](README.it.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
 
 *Home Assistant integration that watches your local network.*
 
 *By Marco Cavallo*
+
+[![GitHub release](https://img.shields.io/github/v/release/marco-cavallo/ha-network-monitor?style=for-the-badge)](https://github.com/marco-cavallo/ha-network-monitor/releases) [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5?style=for-the-badge)](https://hacs.xyz/docs/faq/custom_repositories/) [![License](https://img.shields.io/github/license/marco-cavallo/ha-network-monitor?style=for-the-badge)](LICENSE)
 
 ---
 
@@ -13,6 +15,13 @@
 A custom integration for Home Assistant that scans your local network on a schedule, recognises the devices Home Assistant already knows, warns you when a device that is not on your trusted list appears, and keeps an eye on the ones you cannot afford to lose: router, DNS server, Zigbee coordinators, NVR.
 
 It needs no Python dependencies and no cloud service. Everything runs on your own machine.
+
+## Screenshots
+
+<p align="center"><img src="https://raw.githubusercontent.com/marco-cavallo/ha-network-monitor/main/images/netmon-panel.png" alt="The sidebar panel: every device with its status, open ports and one-click actions." width="100%"></p>
+<p align="center"><em>The sidebar panel: every device with its status, open ports and one-click actions.</em></p>
+
+<sub>Screenshots taken with demo data.</sub>
 
 ## What it does
 
@@ -63,6 +72,14 @@ Push, email or any notify target, with editable templates in 24 languages.
 ---
 
 ## Installation
+
+**With one click:**
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=marco-cavallo&repository=ha-network-monitor&category=integration)
+
+after installing and restarting:
+
+[![Add integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=network_device_monitor)
 
 ### HACS (custom repository)
 
